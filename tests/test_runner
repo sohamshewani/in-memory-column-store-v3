@@ -1,0 +1,11 @@
+#! /bin/sh
+# Test runner for in-memory-column-store
+
+# Build the project
+make
+
+# Run unit tests
+make check
+
+# Run integration tests
+make integration-tests
